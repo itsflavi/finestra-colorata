@@ -1,0 +1,7 @@
+{
+  "name": "finestra-colorata",
+  "owner": { "name": "itsflavi" },
+  "plugins": [
+    { "name": "finestra-colorata", "source": "./plugins/finestra-colorata", "description": "Tinge la finestra di Claude di arancione acceso per riconoscerla subito" }
+  ]
+}
